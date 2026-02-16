@@ -23,8 +23,8 @@ And yes, I’m a big fan of clean CLI tools and meaningful open-source.
 
 - 🐦 [Twitter](https://x.com/fobabs)
 - 💼 [LinkedIn](https://www.linkedin.com/in/fobabs)
-- 🌐 [Website](https://fobabs.co)
-- 📫 Reach out: hi@fobabs.co
+- 🌐 [Website](https://fobabs.com)
+- 📫 Reach out: hi@fobabs.com
 
 Thanks for stopping by!
 
