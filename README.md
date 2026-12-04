@@ -1,31 +1,45 @@
+
 # Hey there, I'm FOBABS 👋
 
-Welcome to my little corner of the internet! I'm a **Software Engineer** who lives in the exciting intersection of **blockchain**, **security**, and **creative problem solving**.
+**Software Engineer and Security Researcher**
 
-I spend my days building things for the decentralized world, from smart contracts to security tools and occasionally, entire ecosystems.
+I build systems, break assumptions, and explore how software can fail.
+
+My interests lie at the intersection of software engineering, cybersecurity, and vulnerability research, with a particular focus on application security.
+
+I'm fascinated by how systems work, how attackers think, and how engineers can build more secure and resilient software.
 
 ### 🧠 What I'm up to
 
-- 🔐 Researching Web3 vulnerabilities and pushing smart contract security forward.
-- 🛠️ Building cool tools beyond reasonable doubts.
-- 🌍 Exploring Real World Assets, DePIN, DeFi, and everything decentralizable.
-- 🧪 Running experiments in my lab.
+- 🔐 Exploring application and API security.
+- 🔎 Researching vulnerabilities across Web2 and Web3.
+- 🛠️ Building security tools and automating repetitive tasks.
+- 🧪 Running experiments in my security lab.
+- 🛡️ Exploring offensive security and secure software architecture.
+- 📝 Documenting my findings, experiments, and lessons.
 
-### 🛠️ Tech & Tools
+### 🎯 Areas of Interest
 
-```solidity
-Solidity • Typescript • Python • Rust • Bash
-```
+- Application Security
+- API Security
+- Vulnerability Research
+- Offensive Security
+- Blockchain and Smart Contract Security
+- Security Engineering and Automation
 
-And yes, I’m a big fan of clean CLI tools and meaningful open-source.
+### 🛠️ Languages & Tools
+
+`TypeScript` `Python` `Solidity` `Rust` `Bash`
+
+I'm a big fan of clean CLI tools, meaningful open source contributions, and understanding what happens under the hood.
 
 ### 🤝 Let's connect
 
-- 🐦 [Twitter](https://x.com/fobabs)
+- 🐦 [X](https://x.com/fobabs)
 - 💼 [LinkedIn](https://www.linkedin.com/in/fobabs)
 - 🌐 [Website](https://fobabs.com)
-- 📫 Reach out: hi@fobabs.com
+- 📫 hi@fobabs.com
 
-Thanks for stopping by!
+---
 
-Feel free to fork, star, or say hi 🌟
+*Stay curious. Question assumptions. Build securely.*
